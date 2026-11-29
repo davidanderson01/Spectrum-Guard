@@ -1,0 +1,6 @@
+{
+  "name": "SpectrumGuard",
+  "description": "Enterprise Wi-Fi & network spectrum analyzer with real-time interference detection, per-device activity forensics, RBAC, SAML/OIDC SSO, SOC2 compliance monitoring, and encrypted audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
